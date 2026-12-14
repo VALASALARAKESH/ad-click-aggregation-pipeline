@@ -1,0 +1,10 @@
+{
+  "event_id": "i1",
+  "event_type": "impression",
+  "event_time": "2026-01-01T11:59:30Z",
+  "user_id": "demo-user-1",
+  "ad_id": "ad-01",
+  "campaign_id": "campaign-01",
+  "advertiser_id": "advertiser-01",
+  "schema_version": 1
+}

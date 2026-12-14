@@ -1,0 +1,13 @@
+{
+  "event_type": "click",
+  "user_id": "demo-user-1",
+  "ad_id": "ad-01",
+  "campaign_id": "campaign-01",
+  "advertiser_id": "advertiser-01",
+  "currency": "USD",
+  "charge_micros": 250000,
+  "fraud_decision": "allow",
+  "schema_version": 1,
+  "event_id": "c1",
+  "event_time": "2026-01-01T12:00:00Z"
+}

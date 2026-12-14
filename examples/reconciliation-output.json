@@ -1,0 +1,57 @@
+{
+  "input_rows": 7,
+  "unique_events": 6,
+  "retry_duplicates": 1,
+  "decisions": [
+    {
+      "event_id": "c1",
+      "status": "billable"
+    },
+    {
+      "event_id": "c6",
+      "status": "billable"
+    },
+    {
+      "event_id": "c2",
+      "status": "duplicate_pair"
+    },
+    {
+      "event_id": "c3",
+      "status": "billable"
+    },
+    {
+      "event_id": "c4",
+      "status": "reject"
+    },
+    {
+      "event_id": "c5",
+      "status": "review"
+    }
+  ],
+  "aggregates": [
+    {
+      "day": "2026-01-01",
+      "level": "ad",
+      "entity_id": "ad-01",
+      "currency": "USD",
+      "clicks": 3,
+      "spend_micros": 800000
+    },
+    {
+      "day": "2026-01-01",
+      "level": "advertiser",
+      "entity_id": "advertiser-01",
+      "currency": "USD",
+      "clicks": 3,
+      "spend_micros": 800000
+    },
+    {
+      "day": "2026-01-01",
+      "level": "campaign",
+      "entity_id": "campaign-01",
+      "currency": "USD",
+      "clicks": 3,
+      "spend_micros": 800000
+    }
+  ]
+}

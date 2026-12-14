@@ -1,0 +1,40 @@
+{
+  "note": "illustrative, not provisioned",
+  "topics": [
+    {
+      "name": "ad_impressions",
+      "key": "user_id",
+      "retention_days": 7
+    },
+    {
+      "name": "ad_clicks",
+      "key": "user_id",
+      "retention_days": 7
+    },
+    {
+      "name": "ad_conversions",
+      "key": "user_id",
+      "retention_days": 7
+    },
+    {
+      "name": "fraud_clicks",
+      "key": "event_id",
+      "retention_days": 7
+    },
+    {
+      "name": "review_clicks",
+      "key": "event_id",
+      "retention_days": 7
+    },
+    {
+      "name": "deduplicated_clicks",
+      "key": "user_id+ad_id",
+      "retention_days": 7
+    },
+    {
+      "name": "metric_deltas",
+      "key": "advertiser_id+bucket_shard",
+      "retention_days": 7
+    }
+  ]
+}
